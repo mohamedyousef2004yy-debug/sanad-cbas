@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B2545">
+<title>Sanad — Car Breakdown Assistance System</title>
+<meta name="description" content="Sanad connects stranded drivers with the nearest mechanic or tow truck: share your location, see who is closest, call, track and pay.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/home" aria-label="Sanad home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+          <path d="M20 3.5 34.5 11v12.2c0 6.9-6.1 11.7-14.5 13.3C11.6 34.9 5.5 30.1 5.5 23.2V11L20 3.5Z" fill="#0B2545"/>
+          <path d="M20 3.5 34.5 11v12.2c0 6.9-6.1 11.7-14.5 13.3C11.6 34.9 5.5 30.1 5.5 23.2V11L20 3.5Z" stroke="#E0A33E" stroke-width="1.6"/>
+          <path d="M15.6 27.4c1.1 1 2.6 1.6 4.3 1.6 3 0 5.2-1.6 5.2-3.9 0-2.2-1.6-3.2-4.6-3.9-2-.5-2.8-.9-2.8-1.8 0-.8.8-1.4 2.2-1.4 1.2 0 2.3.4 3.3 1.1" stroke="#E0A33E" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="27.6" cy="13.6" r="2.1" fill="#E0A33E"/>
+        </svg>
+      </span>
+      <span class="brand-txt"><strong>Sanad</strong><em data-i18n="brand.sub">Roadside Rescue</em></span>
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="Main"></nav>
+    <div class="topbar-right">
+      <select id="roleSel" class="role-sel" aria-label="Demo role"></select>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ar">ع</button>
+      </div>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobilemenu" id="mobileMenu" hidden></div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p data-i18n="foot.about">Sanad is the working prototype of the Car Breakdown Assistance System (CBAS), built for the System Analysis and Design course (DAI 311).</p>
+    <p class="foot-meta" data-i18n="foot.demo">Demo build — data is stored in your browser only.</p>
+  </div>
+</footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-root" id="modalRoot"></div>
+
+<script src="assets/vendor/leaflet.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/views.js"></script>
+<script src="assets/views2.js"></script>
+<script src="assets/views3.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
